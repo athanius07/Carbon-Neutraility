@@ -1,0 +1,8 @@
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Weekly cache refresh (Monday 03:00 UTC)
+[[scheduled.functions]]
+  function = "lcrefresh"
+  cron = "0 3 * * 1"

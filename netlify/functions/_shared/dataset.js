@@ -1,0 +1,111 @@
+function rows(){
+  return [
+  {
+    "Power use": "Hydrogen (fuel cell)",
+    "OEM name": "Komatsu (with GM HYDROTEC)",
+    "Country of origin": "Japan / United States",
+    "Vehicle type": "Dump truck",
+    "Model": "930E (fuel cell power module under co\u2011development)",
+    "Class (t)": "320 t payload",
+    "Engine power": "TBD (fuel cell module validation)",
+    "Blade size (grader)": "",
+    "Bucket size (exc/loader)": "",
+    "Year of release": "Mid\u2011decade testing planned",
+    "Status": "Under development",
+    "Link": "https://www.komatsu.com/en-us/newsroom/2023/gm-komatsu-collaborate-on-hydrogen-fuel-cell-mining-truck",
+    "Link date (YYYY-MM-DD)": "2023-12-12"
+  },
+  {
+    "Power use": "Battery",
+    "OEM name": "MacLean Engineering",
+    "Country of origin": "Canada",
+    "Vehicle type": "Grader",
+    "Model": "GR8 EV surface grader",
+    "Class (t)": "18 ft moldboard class (surface pit grader)",
+    "Engine power": "Battery\u2011electric (specs TBD)",
+    "Blade size (grader)": "18 ft moldboard",
+    "Bucket size (exc/loader)": "",
+    "Year of release": "2025 (division launch); deliveries 2026 (Fortescue program)",
+    "Status": "Under development / pilot orders",
+    "Link": "https://www.powerprogress.com/news/maclean-launches-division-for-surface-mining-equipment/8051316.article",
+    "Link date (YYYY-MM-DD)": "2025-02-28"
+  },
+  {
+    "Power use": "Hydrogen (fuel cell + battery)",
+    "OEM name": "Liebherr / Fortescue",
+    "Country of origin": "Germany / Australia",
+    "Vehicle type": "Dump truck",
+    "Model": "T 264 \u201cEuropa\u201d (hydrogen prototype)",
+    "Class (t)": "~240 t payload",
+    "Engine power": "Fuel cell 500 kW + 1.6 MWh battery (prototype)",
+    "Blade size (grader)": "",
+    "Bucket size (exc/loader)": "",
+    "Year of release": "2024 (first hydrogen operation)",
+    "Status": "Under development",
+    "Link": "https://www.liebherr.com/shared/media/corporate/news/news_2024/05/23/min/liebherr-press-release-fortescue%E2%80%99s-hydrogen-powered-liebherr-t264.pdf",
+    "Link date (YYYY-MM-DD)": "2024-05-23"
+  },
+  {
+    "Power use": "Hydrogen (fuel cell + battery)",
+    "OEM name": "XCMG",
+    "Country of origin": "China",
+    "Vehicle type": "Dump truck",
+    "Model": "EHSL552F (fuel cell dump truck)",
+    "Class (t)": "(Not disclosed; on\u2011highway/contractor dump class)",
+    "Engine power": "Fuel cell 120 kW + high\u2011power battery system",
+    "Blade size (grader)": "",
+    "Bucket size (exc/loader)": "",
+    "Year of release": "2024",
+    "Status": "Released (OEM announcement)",
+    "Link": "https://www.powerprogress.com/news/xcmg-launches-hydrogen-powered-truck/8037974.article",
+    "Link date (YYYY-MM-DD)": "2024-06-28"
+  },
+  {
+    "Power use": "Battery",
+    "OEM name": "Caterpillar",
+    "Country of origin": "United States",
+    "Vehicle type": "Dump truck",
+    "Model": "793 (Battery Electric prototype)",
+    "Class (t)": "~240 t payload",
+    "Engine power": "TBD (battery-electric; validated prototype)",
+    "Blade size (grader)": "",
+    "Bucket size (exc/loader)": "",
+    "Year of release": "2022 demo; Early Learner validation 2024",
+    "Status": "Under development",
+    "Link": "https://www.caterpillar.com/en/news/corporate-press-releases/h/caterpillar-succesfully-demonstrates-first-battery-electric-large-mining-truck.html",
+    "Link date (YYYY-MM-DD)": "2022-11-22"
+  },
+  {
+    "Power use": "Hydrogen (combustion)",
+    "OEM name": "Liebherr",
+    "Country of origin": "Germany",
+    "Vehicle type": "Excavator",
+    "Model": "R 9XX H2 (50 t class prototype)",
+    "Class (t)": "50 t operating weight",
+    "Engine power": "H966 hydrogen ICE (output not disclosed); diesel\u2011like performance",
+    "Blade size (grader)": "",
+    "Bucket size (exc/loader)": "TBD (application dependent)",
+    "Year of release": "2022 (Bauma debut)",
+    "Status": "Under development",
+    "Link": "https://www.liebherr.com/en-int/n/world-premiere-liebherr-debuts-crawler-excavator-with-a-hydrogen-engine-27129-3935641",
+    "Link date (YYYY-MM-DD)": "2022-10-23"
+  },
+  {
+    "Power use": "Diesel hybrid (electric drive)",
+    "OEM name": "Caterpillar",
+    "Country of origin": "United States",
+    "Vehicle type": "Bulldozer",
+    "Model": "D6 XE (diesel-electric drive)",
+    "Class (t)": "~24 t operating weight (construction); mining support",
+    "Engine power": "~215 hp (160 kW) diesel driving electric; efficiency gains",
+    "Blade size (grader)": "",
+    "Bucket size (exc/loader)": "",
+    "Year of release": "2019",
+    "Status": "Released",
+    "Link": "https://www.cat.com/en_US/products/new/equipment/dozers/medium-dozers/117100.html",
+    "Link date (YYYY-MM-DD)": "2019-01-01"
+  }
+];
+}
+
+module.exports = { rows };
